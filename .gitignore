@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment & logs
+.env*
+!.env.example
+*.log
+
+# AI Studio & non-npm artifacts
+public/assets/aistudio/
+metadata.json
+.aistudio/
+bun.lock
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
